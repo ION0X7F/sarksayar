@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Şark Sayar | Şark Hesaplama ve Şark Süresi Hesaplama</title>
+  <meta name="description" content="Şark hesaplama ve şark süresi hesaplama aracı. 4. ve 5. garnizon hizmet sürenizi kolayca hesaplayın, kalan şark gününüzü anında öğrenin. Güncel ve pratik şark sayar.">
+  
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#07111f">
+  <meta name="author" content="Şark Sayar">
+  <link rel="canonical" href="https://sarksayar.com/">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Şark Sayar">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta property="og:title" content="Şark Sayar | Şark Hesaplama Aracı">
+  <meta property="og:description" content="4. ve 5. garnizon şark süresi hesaplama aracı. Kalan şark gününüzü kolayca öğrenin.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Şark Sayar | Şark Hesaplama">
+  <meta name="twitter:description" content="Şark süresi hesaplama aracı. Kalan şark gününüzü kolayca öğrenin.">
+  <meta name="google-site-verification" content="DsmXpv-WomEaBupQbXziE39_dLHUyd1V-hEmP_jDumA">
+
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+  <link rel="apple-touch-icon" href="assets/img/logo.png">
+  <link rel="manifest" href="manifest.json">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N414T2GQJV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-N414T2GQJV');
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Şark Sayar",
+    "url": "https://sarksayar.com/",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "Web",
+    "description": "Şark hesaplama ve şark süresi hesaplama aracı. Kalan şark gününüzü kişisel bilgi girmeden kolayca öğrenin.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TRY" }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"Şark hesaplama resmi sonuç verir mi?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Şark Sayar bilgilendirme amaçlı bir hesaplama aracıdır. Resmi ve kesin sonuçlar için kurumunuzun güncel mevzuatı ve yetkili birimleri esas alınmalıdır."}},
+      {"@type":"Question","name":"Şark süresi kaç gün?","acceptedAnswer":{"@type":"Answer","text":"Bu hesaplama aracında bir şark hedefi 1095 gün olarak kabul edilir. 1095 gün tamamlandığında sistem sonraki şark hesabına geçer."}},
+      {"@type":"Question","name":"Hesaplama nasıl yapılır?","acceptedAnswer":{"@type":"Answer","text":"Şark Sayar, kullanıcıdan aldığı süre bilgilerine göre tahmini kalan günü hesaplar. Sonuçlar bilgilendirme amaçlıdır."}}
+    ]
+  }
+  </script>
+
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="update-banner" id="updateBanner">
+    <span>Yeni sürüm hazır. Güncel hali görmek için yenileyin.</span>
+    <button type="button" onclick="applyUpdate()">Yenile</button>
+  </div>
+
+  <main class="app">
+    <section class="hero">
+      <div class="top-nav">
+        <a href="./index.html" class="logo" aria-label="Şark Sayar">
+          <span class="logo-text">Şark Sayar</span>
+        </a>
+        <nav class="nav-links" aria-label="Ana menü">
+          <a href="./index.html" class="active">Ana Sayfa</a>
+          <a href="./egm-puan-hesaplama/index.html">EGM Puan Hesaplama</a>
+          <a href="./safak-hesaplama/index.html">Şafak Hesaplama</a>
+          <a href="./emeklilik-hesaplama/index.html">Emeklilik Hesaplama</a>
+          <a href="#reklam">Reklam</a>
+          <a href="#sss">SSS</a>
+        </nav>
+      </div>
+      <div class="badge">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+        Kişisel veri istemez
+      </div>
+      <div class="badge app-install-badge" onclick="installApp()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+        Uygulamayı Ekle
+      </div>
+      
+      <div class="hero-actions">
+        <a class="mini-button primary-link" href="#hesaplama">Hemen Şark Hesapla</a>
+        <details class="extra-tools-dropdown">
+          <summary class="mini-button secondary-link" style="display:flex; justify-content:center; align-items:center;">Diğer Araçlar & Menü ▾</summary>
+          <div class="extra-tools-content">
+            <a class="mini-button" href="./egm-puan-hesaplama/index.html">EGM Puan Hesapla</a>
+            <a class="mini-button" href="./safak-hesaplama/index.html">Şafak Hesapla</a>
+            <a class="mini-button" href="./emeklilik-hesaplama/index.html">Emeklilik Hesapla</a>
+            <button class="mini-button" type="button" onclick="shareSite()">Siteyi Paylaş</button>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="card result-card" id="resultCard">
+      <div class="small-label" id="currentStageLabel">1. Şark kalan hizmet</div>
+      <div class="big-number" id="remainingDays">1095</div>
+      <div class="big-caption" id="statusText">Bilgilerinizi girerek şark süresi hesaplama işlemini başlatın.</div>
+      <div class="pill-row">
+        <span class="pill" id="stagePill">1. Şark</span>
+        <span class="pill" id="completedStagePill">Tamamlanan şark: 0</span>
+        
+      </div>
+      <div class="progress-wrap">
+        <div class="progress" id="progressBar"></div>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <span class="small-label">Bu şarkta tamamlanan</span>
+          <strong id="stageCompletedDays">0</strong>
+        </div>
+        <div class="stat">
+          <span class="small-label">Bu şark hedefi</span>
+          <strong id="targetDays">1095</strong>
+        </div>
+        <div class="stat">
+          <span class="small-label">Bu görev etkisi</span>
+          <strong id="currentCredit">0</strong>
+        </div>
+        <div class="stat">
+          <span class="small-label">Genel toplam</span>
+          <strong id="grandTotal">0</strong>
+        </div>
+        <div class="stat" style="grid-column: 1 / -1; background: rgba(56,189,248,.1); border-color: rgba(56,189,248,.3);">
+          <span class="small-label">Geçici Görev (GDH) Şark Etkisi</span>
+          <strong id="gdhEffect" style="color: #38bdf8;">0</strong>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="card" id="hesaplama">
+      <h2 class="section-title">Şark Süresi Hesaplama</h2>
+      <label for="region">Şu an hangi garnizondasınız?</label>
+      <select id="region">
+        <option value="1">1. Garnizon</option>
+        <option value="2">2. Garnizon</option>
+        <option value="3">3. Garnizon</option>
+        <option value="4">4. Garnizon</option>
+        <option value="5">5. Garnizon</option>
+      </select>
+      <div class="hint">1., 2. ve 3. garnizonlar mevcut görevde şarktan sayılmaz. 4. ve 5. garnizonlar şark hesabına eklenir.</div>
+
+      <label for="startDate">Görev başlangıç tarihi</label>
+      <div class="date-field" role="button" tabindex="0" onclick="openDatePicker()" onkeydown="handleDateFieldKey(event)">
+        <span id="startDateDisplay">Tarih seçin</span>
+        <input type="date" id="startDate" aria-label="Görev başlangıç tarihi" />
+      </div>
+      <div class="hint">Sayaç, bu tarihe göre her açılışta güncel sonuç gösterir.</div>
+
+      <label for="prev4Days">Daha önce 4. garnizonda yaptığınız süre (gün)</label>
+      <input type="number" id="prev4Days" min="0" step="1" placeholder="Örn: 120" />
+      <div class="hint">Bu görev hariç önceki 4. garnizon sürenizi gün olarak girin.</div>
+
+      <label for="prev5Days">Daha önce 5. garnizonda yaptığınız süre (gün)</label>
+      <input type="number" id="prev5Days" min="0" step="1" placeholder="Örn: 90" />
+      <div class="hint">Bu görev hariç önceki 5. garnizon sürenizi gün olarak girin.</div>
+
+      <label for="temporaryDutyRegion">Geçici görev hangi garnizona?</label>
+      <select id="temporaryDutyRegion">
+        <option value="none">Geçici görev yok</option>
+        <option value="1">1. Garnizon</option>
+        <option value="2">2. Garnizon</option>
+        <option value="3">3. Garnizon</option>
+        <option value="4">4. Garnizon</option>
+        <option value="5">5. Garnizon</option>
+      </select>
+
+      <label for="temporaryDutyDays">Geçici görev toplam gün sayısı</label>
+      <input type="number" id="temporaryDutyDays" min="0" step="1" placeholder="Örn: 45" />
+      <div class="hint">Varsa geçici görev sürenizi gün olarak girin. Hesaplama, mevcut garnizonunuz ve geçici görev garnizonunuza göre yapılır.</div>
+
+      <label for="manualCorrectionDays">Varsa hizmetten sayılmayan / manuel düzeltme günü</label>
+      <input type="number" id="manualCorrectionDays" min="0" step="1" placeholder="Yoksa boş bırakın" />
+      <div class="hint">Özel durumlar için opsiyoneldir. Girilen gün toplamdan düşülür.</div>
+
+      <button class="btn-primary" onclick="saveAndCalculate()">Şark Süresi Hesapla ve Kaydet</button>
+      <button class="btn-secondary" onclick="markDutyFinished()">Görev Bitti</button>
+      <button class="btn-danger" onclick="resetApp()">Verileri Sıfırla</button>
+
+
+    </section>
+
+    <section class="card side-seo">
+      <h2 class="section-title">Şark Süresi Hesaplama Bilgileri</h2>
+      <p>Şark süresi hesaplama, askeri personelin görev planlaması açısından kritik bir konudur. Bu araç sayesinde kalan şark sürenizi hızlıca öğrenebilirsiniz.</p>
+      <p>Şark hesaplama işlemi özellikle 4. ve 5. garnizon görevleri için önemlidir. Kullanıcılar en çok "şark hesaplama" ve "şark süresi hesaplama" gibi terimleri aramaktadır.</p>
+      <p>Şark Sayar, bu ihtiyacı karşılamak için geliştirilmiş pratik bir şark sayar aracıdır ve tamamen ücretsizdir.</p>
+    </section>
+
+    <section class="card ad-card" style="text-align:center; padding:28px;">
+      <h2 class="ad-title">Reklam Alanı</h2>
+      <p class="ad-text">Bu alan sponsor ve reklam yerleşimi için ayrılmıştır.</p>
+      <p class="ad-text" style="margin-top:8px; font-size:13px; opacity:.8;">Markanızı hedef kitleye doğrudan ulaştırın</p>
+    </section>
+
+    <section class="card trust-card">
+      <h2 class="section-title">Neden Şark Sayar?</h2>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <div><strong>Kişisel veri istemez</strong><span>Ad, sicil, telefon, konum veya kimlik bilgisi girmenize gerek yoktur.</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <div><strong>Hızlı ve cihaz içi hesaplama</strong><span>Hesaplama tarayıcınızda yapılır. Sunucuya kişisel hesaplama verisi gönderilmez.</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+          </div>
+          <div><strong>Günlük otomatik güncellenir</strong><span>Başlangıç tarihinize göre kalan şark süresi her açılışta yeniden hesaplanır.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card ad-card" id="reklam">
+      <h2 class="ad-title">Buraya Reklam Verebilirsiniz</h2>
+      <p class="ad-text">Şark Sayar; askerî personel, saha personeli ve garnizon süresi araştıran kullanıcıların doğrudan kullandığı niş bir şark hesaplama aracıdır.</p>
+      <ul class="ad-list">
+        <li>Askerî ekipman, bot, çanta, outdoor ve saha ürünleri için hedef kitleye ulaşın.</li>
+        <li>Reklam alanları doğal ve kullanıcı deneyimini bozmayacak şekilde konumlandırılır.</li>
+        <li>İletişim için reklam@sarksayar.com adresi kullanılabilir.</li>
+      </ul>
+      <div class="contact-box">
+        <strong>Reklam ve iş birliği</strong>
+        <p>Askerî personel ve saha kullanıcılarına hitap eden ürün veya hizmetleriniz için reklam@sarksayar.com üzerinden iletişime geçebilirsiniz.</p>
+      </div>
+    </section>
+
+    <section class="card seo-section">
+      <h2>Şark Hesaplama Aracı (2026 Güncel)</h2>
+      <p>Şark hesaplama işlemi, Türkiye'de görev yapan askeri personelin en çok araştırdığı konular arasında yer alır. Şark Sayar, bu ihtiyacı karşılamak için geliştirilmiş hızlı ve sade bir şark süresi hesaplama aracıdır.</p>
+      <p>Bu araç sayesinde kullanıcılar herhangi bir kişisel veri paylaşmadan, yalnızca görev sürelerini girerek kalan şark gününü anında öğrenebilir.</p>
+      <h2>Şark Hesaplama Nedir?</h2>
+      <p>Şark hesaplama, askeri personelin doğu görevlerinde geçirdiği sürelerin değerlendirilmesi ve kalan hizmet süresinin belirlenmesi için yapılan hesaplama işlemidir.</p>
+      <p>Şark hesaplama, askerî personelin 4. ve 5. garnizon bölgelerinde geçen hizmet süresini ve kalan şark gününü hesaplamak için kullanılan pratik bir yöntemdir. Bu sayfadaki şark süresi hesaplama aracı, kullanıcıdan kişisel bilgi istemeden yalnızca matematiksel süre bilgileriyle sonuç üretir.</p>
+
+      <h3>Şark Süresi Hesaplama Aracı Ne Sağlar?</h3>
+      <p>Şark Sayar, girdiğiniz görev bilgilerine göre tahmini kalan süreyi hızlıca gösterir. Sonuç ekranında kalan gün, tamamlanan süre ve toplam ilerleme sade biçimde sunulur.</p>
+
+      <h3>4. Garnizon ve 5. Garnizon Bilgisi</h3>
+      <p>Uygulama, kullanıcının seçtiği garnizon ve süre bilgilerine göre otomatik hesaplama yapar. Hesaplama detayları kullanıcıyı yormadan sonuç ekranında özetlenir.</p>
+
+      <h3>Şark Sayar Ne İşe Yarar?</h3>
+      <p>Şark Sayar, kullanıcıya sade bir arayüz ile hızlı sonuç sunar. Özellikle mobil kullanım için optimize edilmiştir ve günlük otomatik güncellenir.</p>
+
+      <h3>Kimler Şark Hesaplama Yapmalı?</h3>
+      <ul>
+        <li>4. ve 5. garnizonda görev yapan askeri personel</li>
+        <li>Şark görevine yeni başlayacak olanlar</li>
+        <li>Geçmiş görevlerini analiz etmek isteyen personel</li>
+      </ul>
+
+      <h3>Şark Hesaplama Neden Önemlidir?</h3>
+      <p>Doğru şark süresi hesaplama, görev planlaması açısından büyük önem taşır. Personelin ne kadar süresi kaldığını bilmesi, hem bireysel hem de kurumsal planlama açısından kritiktir.</p>
+      <p>Şark sayar, kalan gününüzü her açılışta otomatik günceller. Böylece “kaç günüm kaldı?” sorusuna hızlı ve sade bir cevap verir.</p>
+    </section>
+
+    <section class="card seo-section faq" id="sss">
+      <h2>Şark Hesaplama Hakkında Sık Sorulan Sorular</h2>
+      <details open>
+        <summary>Şark hesaplama resmi sonuç verir mi?</summary>
+        <p>Hayır. Bu araç bilgilendirme amaçlıdır. Resmi ve kesin sonuçlar için kurumunuzun güncel mevzuatı ve yetkili birimleri esas alınmalıdır.</p>
+      </details>
+      <details>
+        <summary>Şark süresi sonucu kesin midir?</summary>
+        <p>Hayır. Sonuçlar bilgilendirme amaçlı tahmini sonuçlardır. Resmi işlem ve kesin değerlendirme için yetkili birimlerin bilgisi esas alınmalıdır.</p>
+      </details>
+      <details>
+        <summary>Hesaplama detaylarını girmem gerekir mi?</summary>
+        <p>Hayır. Sadece sonuç için gerekli temel süre bilgilerini girmeniz yeterlidir. Kişisel bilgi istenmez.</p>
+      </details>
+      <details>
+        <summary>Kişisel bilgilerim saklanıyor mu?</summary>
+        <p>Hayır. Ad, sicil, telefon, konum veya kimlik bilgisi istenmez. Girilen hesaplama verileri yalnızca bu cihazdaki tarayıcıda saklanır.</p>
+      </details>
+      <details>
+        <summary>Bu site mobil uygulama olacak mı?</summary>
+        <p>Evet. Şark Sayar için mobil uygulama planlanmaktadır. Web sürümü önce kullanıcı deneyimini ve hesaplama mantığını olgunlaştırmak için yayına alınmıştır.</p>
+      </details>
+    </section>
+
+    <footer class="footer">
+      <strong>Uyarı:</strong> Şark Sayar resmi bir kurum uygulaması değildir. Şark hesaplama ve şark süresi hesaplama sonuçları bilgilendirme amaçlıdır.
+      <br><br>
+      <span>© ION0X7F TÜM HAKLARI SAKLIDIR 2026</span>
+    </footer>
+  </main>
+
+  <div id="toastContainer" class="toast-container"></div>
+
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

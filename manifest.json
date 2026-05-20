@@ -1,0 +1,19 @@
+{
+  "name": "\u015eark Sayar",
+  "short_name": "\u015eark Sayar",
+  "description": "\u015eark s\u00fcresi hesaplama arac\u0131",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/assets/img/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
